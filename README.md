@@ -2,7 +2,7 @@
 
 ## Overview 
 
-This project focuses on debeloping a deep learning-based classifier for Human Activity Recognition (HAR) using a 1-Dimensional Concolutional Neural Network (1D-CNN) implemented with TensorFlow.
+This project focuses on developing a deep learning-based classifier for Human Activity Recognition (HAR) using a 1-Dimensional Convolutional Neural Network (1D-CNN) implemented with TensorFlow.
 
 The objective is to automatically classify human activities based on sensor data into six different categories:
 
@@ -13,7 +13,7 @@ The objective is to automatically classify human activities based on sensor data
    - Upstairs
    - Downstairs
 
-The model is trained and evaluated using the WIDM (Wireless Sensor Data Mining) dataset, which contains smartphone sensor measurements colledted during different human activities.
+The model is trained and evaluated using the WIDM (Wireless Sensor Data Mining) dataset, which contains smartphone sensor measurements collected during different human activities.
 
 
 ## Research Objective
@@ -22,7 +22,7 @@ The main objective of this study is to investigate the effectiveness of a 1D-CNN
 
 ## Dataset
 
-The experiments are conducted using the Wisdm dataset, which contains accelerometer-based sensor data representing six categories of human activities.
+The experiments are conducted using the WISDM dataset, which contains accelerometer-based sensor data representing six categories of human activities.
 
 The dataset consists of sequential time-series measurements that require preprocessing before being used for deep learning.
 
