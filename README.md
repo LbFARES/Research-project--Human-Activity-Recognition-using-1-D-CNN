@@ -61,5 +61,5 @@ Future work could focus on improving the performance through:
    - Hyperparameter optimization
    - Architecture modifications
    - Changing the batch size/ learning rate.
-   - Comparison with other state-of-the-art-approaches
+   - Comparison with other state-of-the-art approaches
 
