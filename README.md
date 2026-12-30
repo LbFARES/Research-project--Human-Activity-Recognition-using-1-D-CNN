@@ -13,7 +13,7 @@ The objective is to automatically classify human activities based on sensor data
    - Upstairs
    - Downstairs
 
-The model is trained and evaluated using the WIDM (Wireless Sensor Data Mining) dataset, which contains smartphone sensor measurements collected during different human activities.
+The model is trained and evaluated using the WISDM (Wireless Sensor Data Mining) dataset, which contains smartphone sensor measurements collected during different human activities.
 
 
 ## Research Objective
